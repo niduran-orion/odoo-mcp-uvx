@@ -125,7 +125,7 @@ Add to `.vscode/mcp.json` in your workspace:
       "env": {
         "ODOO_URL": "https://mycompany.odoo.com",
         "ODOO_DB": "mycompany-prod-12345",
-        "ODOO_USER": "ai-team@mycompany.com",
+        "ODOO_USER": "user@mycompany.com",
         "ODOO_PASSWORD": "your-password"
       }
     }
@@ -153,7 +153,7 @@ Add to `~/.config/zed/settings.json` under `"context_servers"`.
 | `ODOO_PORT` | No | Port number (used when `ODOO_URL` is a bare hostname) | `443` |
 | `ODOO_PROTOCOL` | No | Protocol hint when `ODOO_URL` is a bare hostname | `jsonrpc+ssl`, `https`, `http` |
 | `ODOO_DB` | Recommended | Database name | `myco-prod-28478563` |
-| `ODOO_USER` | Yes* | Odoo username (email) | `ai-team@myco.com` |
+| `ODOO_USER` | Yes* | Odoo username (email) | `userm@myco.com` |
 | `ODOO_PASSWORD` | Yes* | Odoo password **or** API key | `eaqwywMXbpx9fqYDdBxr` |
 | `ODOO_API_KEY` | Yes* | API key (alternative to password; requires `ODOO_USER`) | `0ef5b399e9...` |
 | `ODOO_LOCALE` | No | Language for Odoo responses | `es_ES`, `fr_FR` |
@@ -172,7 +172,7 @@ ODOO_URL=mycompany.odoo.com
 ODOO_PORT=443
 ODOO_PROTOCOL=jsonrpc+ssl
 ODOO_DB=mycompany-prod-28478563
-ODOO_USER=ai-team@mycompany.com
+ODOO_USER=user@mycompany.com
 ODOO_PASSWORD=eaqwywMXbpx9fqYDdBxr
 ```
 
